@@ -1,0 +1,431 @@
+[
+  {
+    "id": "ferrari",
+    "name": "Ferrari",
+    "legalName": "Ferrari N.V.",
+    "monogram": "F",
+    "country": "Italy",
+    "headquarters": "Maranello, Emilia-Romagna",
+    "founded": 1939,
+    "roadCarsSince": 1947,
+    "accent": "#e0312b",
+    "tagline": "Rosso corsa, ingegno assoluto.",
+    "status": "verified",
+    "description": "Scuderia Ferrari raced before it built road cars, and that track-first instinct still shapes every berlinetta. From the 9,000 rpm 458 Italia to the 1,030 PS SF90 XX Stradale and the 830 PS, 9,500 rpm 12Cilindri, the three verified Ferraris here span three distinct answers to the same question: how should a driver feel at speed?",
+    "focus": [
+      "Mid-engine V8 berlinettas",
+      "Hybrid hypercars",
+      "Naturally aspirated V12 grand tourers"
+    ],
+    "sources": [
+      {
+        "title": "Ferrari — official website",
+        "publisher": "Ferrari N.V.",
+        "url": "https://www.ferrari.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      },
+      {
+        "title": "Ferrari 458 Italia",
+        "publisher": "Ferrari N.V.",
+        "url": "https://www.ferrari.com/en-EN/auto/458-italia",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      },
+      {
+        "title": "Ferrari SF90 XX Stradale",
+        "publisher": "Ferrari N.V.",
+        "url": "https://www.ferrari.com/en-EN/auto/sf90-xx-stradale",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      },
+      {
+        "title": "Ferrari 12Cilindri",
+        "publisher": "Ferrari N.V.",
+        "url": "https://www.ferrari.com/en-EN/auto/ferrari-12cilindri",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "ferrari",
+    "carCount": 3,
+    "verifiedModelCount": 3,
+    "audioArchiveCount": 1,
+    "carIds": [
+      "ferrari-458-italia",
+      "ferrari-sf90-xx",
+      "ferrari-12cilindri"
+    ]
+  },
+  {
+    "id": "lamborghini",
+    "name": "Lamborghini",
+    "legalName": "Automobili Lamborghini S.p.A.",
+    "monogram": "L",
+    "country": "Italy",
+    "headquarters": "Sant’Agata Bolognese, Emilia-Romagna",
+    "founded": 1963,
+    "accent": "#f2c230",
+    "tagline": "Uncompromising by design.",
+    "status": "verified",
+    "description": "Ferruccio Lamborghini set out to build a grand tourer that was sharper than anything from Maranello, and the company has rarely softened since. The Aventador LP 700-4 brought a carbon monocoque, pushrod suspension and a 6.5-litre V12 to the supercar mainstream in 2011; the Temerario replaces the Huracán with a 10,000 rpm twin-turbo V8 and a plug-in hybrid e-AWD system.",
+    "focus": [
+      "Naturally aspirated V12 flagships",
+      "Carbon-fibre monocoques",
+      "Hybrid V8 e-AWD supercars"
+    ],
+    "sources": [
+      {
+        "title": "Lamborghini — official website",
+        "publisher": "Automobili Lamborghini S.p.A.",
+        "url": "https://www.lamborghini.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      },
+      {
+        "title": "Lamborghini Aventador — heritage",
+        "publisher": "Automobili Lamborghini S.p.A.",
+        "url": "https://www.lamborghini.com/en-en/history/aventador",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      },
+      {
+        "title": "Lamborghini Temerario",
+        "publisher": "Automobili Lamborghini S.p.A.",
+        "url": "https://www.lamborghini.com/en-en/models/temerario",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "lamborghini",
+    "carCount": 2,
+    "verifiedModelCount": 2,
+    "audioArchiveCount": 2,
+    "carIds": [
+      "lamborghini-aventador",
+      "lamborghini-temerario"
+    ]
+  },
+  {
+    "id": "mclaren",
+    "name": "McLaren",
+    "legalName": "McLaren Automotive Limited",
+    "monogram": "McL",
+    "country": "United Kingdom",
+    "headquarters": "Woking, Surrey",
+    "founded": 2010,
+    "accent": "#ff7a1a",
+    "tagline": "Weight is the enemy.",
+    "status": "verified",
+    "description": "McLaren Automotive turned Formula 1 carbon-fibre expertise into a road-car company in 2010. Every car here is built around a carbon tub and a mid-mounted twin-turbo engine: the 570S introduced the carbon MonoCell II to the Sports Series, while the Artura pairs a 120° V6 with an axial-flux e-motor and a 7.4 kWh battery.",
+    "focus": [
+      "Carbon-fibre monocoques",
+      "Mid-engine twin-turbo V8s",
+      "High-performance hybrids"
+    ],
+    "sources": [
+      {
+        "title": "McLaren Automotive — official website",
+        "publisher": "McLaren Automotive Limited",
+        "url": "https://cars.mclaren.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      },
+      {
+        "title": "McLaren 570S",
+        "publisher": "McLaren Automotive Limited",
+        "url": "https://cars.mclaren.com/en/570s",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      },
+      {
+        "title": "McLaren Artura",
+        "publisher": "McLaren Automotive Limited",
+        "url": "https://cars.mclaren.com/en/artura",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "mclaren",
+    "carCount": 2,
+    "verifiedModelCount": 2,
+    "audioArchiveCount": 1,
+    "carIds": [
+      "mclaren-570s",
+      "mclaren-artura"
+    ]
+  },
+  {
+    "id": "bmw",
+    "name": "BMW M",
+    "legalName": "BMW M GmbH (BMW AG)",
+    "monogram": "M",
+    "country": "Germany",
+    "headquarters": "Munich / Garching, Bavaria",
+    "founded": 1972,
+    "accent": "#3fa9f5",
+    "tagline": "Sheer driving pleasure, engineered by M.",
+    "status": "verified",
+    "description": "BMW M began as a motorsport subsidiary in 1972 and became the performance division of BMW AG. The G80 M3 and G82 M4 Competition share the S58 twin-turbo inline-six and represent the modern turbocharged era of the M3/M4 bloodline — one a four-door saloon with M xDrive, the other a rear-driven coupé.",
+    "focus": [
+      "Twin-turbo inline-six engines",
+      "M xDrive all-wheel drive",
+      "Everyday performance cars"
+    ],
+    "sources": [
+      {
+        "title": "BMW Group PressClub — official technical data and press releases",
+        "publisher": "BMW Group",
+        "url": "https://www.press.bmwgroup.com/global",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      },
+      {
+        "title": "BMW M — official website",
+        "publisher": "BMW M GmbH",
+        "url": "https://www.bmw-m.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "bmw",
+    "carCount": 2,
+    "verifiedModelCount": 2,
+    "audioArchiveCount": 2,
+    "carIds": [
+      "bmw-m4-competition",
+      "bmw-m3-g80"
+    ]
+  },
+  {
+    "id": "porsche",
+    "name": "Porsche",
+    "legalName": "Dr. Ing. h.c. F. Porsche AG",
+    "monogram": "P",
+    "country": "Germany",
+    "headquarters": "Stuttgart-Zuffenhausen, Baden-Württemberg",
+    "founded": 1931,
+    "accent": "#c8a55a",
+    "tagline": "Engineered for the long run.",
+    "status": "asset-pending",
+    "pendingSince": "2026-12-16",
+    "pendingReason": "A candidate 911 GLB was inspected and rejected. Its Sketchfab metadata names a modern “Porsche 911 Carrera 4S”, but the mesh and material names (930_*) and proportions describe a classic 930 Turbo, and the file is licensed CC BY-SA 4.0, which would impose share-alike obligations on derivative assets. We will not present an unverified or mismatched model as a Porsche 911.",
+    "whatWeNeed": [
+      "A production Porsche 911 (992 generation preferred) model whose official title, model year and mesh are consistent.",
+      "A verified license permitting commercial use with attribution (CC BY 4.0, CC0 or written permission) — CC BY-SA models need a separate review.",
+      "Documented creator, source URL, download location and checksum.",
+      "A vehicle-specific 911 recording with a verified, commercially compatible license."
+    ],
+    "targetModels": [
+      "911 Carrera (992)",
+      "911 GT3 (992)",
+      "718 Cayman GT4 RS",
+      "Taycan Turbo GT"
+    ],
+    "sources": [
+      {
+        "title": "Porsche — official website",
+        "publisher": "Dr. Ing. h.c. F. Porsche AG",
+        "url": "https://www.porsche.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "porsche",
+    "carCount": 0,
+    "verifiedModelCount": 0,
+    "audioArchiveCount": 0,
+    "carIds": []
+  },
+  {
+    "id": "bugatti",
+    "name": "Bugatti",
+    "legalName": "Bugatti Automobiles S.A.S.",
+    "monogram": "EB",
+    "country": "France",
+    "headquarters": "Molsheim, Alsace",
+    "founded": 1909,
+    "accent": "#2f6bff",
+    "tagline": "Art, forme, performance.",
+    "status": "asset-pending",
+    "pendingSince": "2026-12-16",
+    "pendingReason": "The only Bugatti entry located in the open model repository (medium/bugatti/bolide-2024) is a 0-byte placeholder file, not a usable model. No verified, downloadable production Bugatti GLB/GLTF with a confirmed license has been obtained yet.",
+    "whatWeNeed": [
+      "A complete, non-placeholder GLB/GLTF of a production Bugatti (Chiron, Bolide or Tourbillon).",
+      "Verified creator, original source page, license and download URL.",
+      "A vehicle-specific recording with a verified license."
+    ],
+    "targetModels": [
+      "Chiron Super Sport",
+      "Bolide",
+      "Tourbillon",
+      "Veyron 16.4"
+    ],
+    "sources": [
+      {
+        "title": "Bugatti — official website",
+        "publisher": "Bugatti Automobiles S.A.S.",
+        "url": "https://www.bugatti.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "bugatti",
+    "carCount": 0,
+    "verifiedModelCount": 0,
+    "audioArchiveCount": 0,
+    "carIds": []
+  },
+  {
+    "id": "mercedes-amg",
+    "name": "Mercedes-AMG",
+    "legalName": "Mercedes-AMG GmbH",
+    "monogram": "AMG",
+    "country": "Germany",
+    "headquarters": "Affalterbach, Baden-Württemberg",
+    "founded": 1967,
+    "accent": "#b8c2cc",
+    "tagline": "Hand-built. Track-bred.",
+    "status": "asset-pending",
+    "pendingSince": "2026-12-16",
+    "pendingReason": "No production Mercedes-AMG GLB/GLTF with a verified license and verified vehicle identity has been added to the library yet. The marque is mapped so its future models can be integrated without restructuring the data.",
+    "whatWeNeed": [
+      "A verified production AMG model (e.g. AMG GT or “One”) with creator, source and license documentation.",
+      "A vehicle-specific recording with a verified license."
+    ],
+    "targetModels": [
+      "AMG GT 63 S",
+      "AMG GT Black Series",
+      "AMG One",
+      "C 63 S E Performance"
+    ],
+    "sources": [
+      {
+        "title": "Mercedes-AMG — official website",
+        "publisher": "Mercedes-AMG GmbH",
+        "url": "https://www.mercedes-amg.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "mercedes-amg",
+    "carCount": 0,
+    "verifiedModelCount": 0,
+    "audioArchiveCount": 0,
+    "carIds": []
+  },
+  {
+    "id": "audi",
+    "name": "Audi",
+    "legalName": "Audi AG",
+    "monogram": "A",
+    "country": "Germany",
+    "headquarters": "Ingolstadt / Neckarsulm, Bavaria",
+    "founded": 1909,
+    "accent": "#d0021b",
+    "tagline": "Vorsprung durch Technik.",
+    "status": "asset-pending",
+    "pendingSince": "2026-12-16",
+    "pendingReason": "No production Audi or Audi Sport model with a verified license has been added yet. The marque remains asset-pending rather than showing an unverified or generic car.",
+    "whatWeNeed": [
+      "A verified production Audi model (e.g. R8 or RS e-tron GT) with creator, source and license documentation.",
+      "A vehicle-specific recording with a verified license."
+    ],
+    "targetModels": [
+      "R8 V10 Performance",
+      "RS e-tron GT",
+      "RS 6 Avant",
+      "TT RS"
+    ],
+    "sources": [
+      {
+        "title": "Audi — official website",
+        "publisher": "Audi AG",
+        "url": "https://www.audi.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "audi",
+    "carCount": 0,
+    "verifiedModelCount": 0,
+    "audioArchiveCount": 0,
+    "carIds": []
+  },
+  {
+    "id": "aston-martin",
+    "name": "Aston Martin",
+    "legalName": "Aston Martin Lagonda Global Holdings plc",
+    "monogram": "AM",
+    "country": "United Kingdom",
+    "headquarters": "Gaydon, Warwickshire",
+    "founded": 1913,
+    "accent": "#0f8a6a",
+    "tagline": "Power, beauty, soul.",
+    "status": "asset-pending",
+    "pendingSince": "2026-12-16",
+    "pendingReason": "No production Aston Martin GLB/GLTF with a verified license and verified vehicle identity has been located yet. The marque is mapped and ready for verified assets.",
+    "whatWeNeed": [
+      "A verified production Aston Martin model (e.g. DB12, Vantage or Valkyrie) with creator, source and license documentation.",
+      "A vehicle-specific recording with a verified license."
+    ],
+    "targetModels": [
+      "DB12",
+      "Vantage (2024)",
+      "Valkyrie",
+      "DBS Superleggera"
+    ],
+    "sources": [
+      {
+        "title": "Aston Martin — official website",
+        "publisher": "Aston Martin Lagonda",
+        "url": "https://www.astonmartin.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "aston-martin",
+    "carCount": 0,
+    "verifiedModelCount": 0,
+    "audioArchiveCount": 0,
+    "carIds": []
+  },
+  {
+    "id": "koenigsegg",
+    "name": "Koenigsegg",
+    "legalName": "Koenigsegg Automotive AB",
+    "monogram": "K",
+    "country": "Sweden",
+    "headquarters": "Ängelholm, Skåne",
+    "founded": 1994,
+    "accent": "#9ec5ff",
+    "tagline": "Megacar engineering from Ängelholm.",
+    "status": "asset-pending",
+    "pendingSince": "2026-12-16",
+    "pendingReason": "No production Koenigsegg GLB/GLTF with a verified license has been obtained yet. The marque is listed honestly as asset-pending.",
+    "whatWeNeed": [
+      "A verified production Koenigsegg model (e.g. Jesko, Regera or CC850) with creator, source and license documentation.",
+      "A vehicle-specific recording with a verified license."
+    ],
+    "targetModels": [
+      "Jesko Absolut",
+      "Regera",
+      "CC850",
+      "Gemera"
+    ],
+    "sources": [
+      {
+        "title": "Koenigsegg — official website",
+        "publisher": "Koenigsegg Automotive AB",
+        "url": "https://www.koenigsegg.com/",
+        "type": "manufacturer",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "slug": "koenigsegg",
+    "carCount": 0,
+    "verifiedModelCount": 0,
+    "audioArchiveCount": 0,
+    "carIds": []
+  }
+]

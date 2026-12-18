@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output (regenerate with `npm run build`)
+client/dist/
+dist/
+
+# Environment & secrets — never commit real credentials
+.env
+.env.local
+.env.*.local
+
+# Logs & test artifacts
+*.log
+npm-debug.log*
+test-results/
+playwright-report/
+coverage/
+
+# Internal research scratch (licence probes, raw audio captures, diagnostic renders).
+# Not read by the app, server, tests or data build. Safe to delete.
+_research/
+
+# Editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

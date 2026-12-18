@@ -1,0 +1,94 @@
+{
+  "name": "APEX GARAGE dataset",
+  "generatedAt": "2026-12-18T09:33:09.641Z",
+  "rules": [
+    "Unknown specifications are stored as null and displayed as \"Not available\".",
+    "Only production-vehicle GLB models with verified creator, source URL, license and download location are listed as available.",
+    "Audio recordings are vehicle-specific, CC BY 3.0 excerpts from Wikimedia Commons; missing recordings are marked unavailable."
+  ],
+  "counts": {
+    "brands": 10,
+    "brandsWithVerifiedCars": 4,
+    "brandsAssetPending": 6,
+    "cars": 9,
+    "verifiedModels": 9,
+    "carsWithAudio": 6,
+    "carsWithoutAudio": 3,
+    "carsWithInterior": 1,
+    "renderedAudioCues": 36
+  },
+  "models": [
+    {
+      "id": "ferrari-458-italia",
+      "file": "/models/ferrari-458-italia.glb",
+      "bytes": 1681572,
+      "sha256": "cafe3f48da6797aa9bde75ca768bc5b57db366575fd233e90df186ae988a876e",
+      "license": "CC BY 4.0",
+      "creator": "vicent091036"
+    },
+    {
+      "id": "ferrari-sf90-xx",
+      "file": "/models/ferrari-sf90-xx.glb",
+      "bytes": 2566272,
+      "sha256": "412e4b787778bd2d4ea3e463a2c4b2c651c86c511674ec48011e610f92d30308",
+      "license": "CC BY 4.0",
+      "creator": "Ddiaz Design"
+    },
+    {
+      "id": "ferrari-12cilindri",
+      "file": "/models/ferrari-12cilindri.glb",
+      "bytes": 2901212,
+      "sha256": "a206b0b7807ed7c6c8400e5ed4a1820ac4d913b92bce7c27804fcccbfba6f1f5",
+      "license": "CC BY 4.0",
+      "creator": "Ddiaz Design"
+    },
+    {
+      "id": "lamborghini-aventador",
+      "file": "/models/lamborghini-aventador.glb",
+      "bytes": 7423384,
+      "sha256": "78bb593ae50bf4b26dcf1e6524a84f62f18d7be86e4243de25e36d2930d59760",
+      "license": "CC BY 4.0",
+      "creator": "BlackCube"
+    },
+    {
+      "id": "lamborghini-temerario",
+      "file": "/models/lamborghini-temerario.glb",
+      "bytes": 8003300,
+      "sha256": "ad20b8267ad79d65dec6729fecb8704a163d1ac575b9646ecb3cd3fb8a20568c",
+      "license": "CC BY 4.0",
+      "creator": "Harsh Palan"
+    },
+    {
+      "id": "mclaren-570s",
+      "file": "/models/mclaren-570s.glb",
+      "bytes": 1519012,
+      "sha256": "abe0311a1c9653d1259d5fa8568407424d5da2ebca21194709e55f6877589c23",
+      "license": "CC BY 4.0",
+      "creator": "Ddiaz Design"
+    },
+    {
+      "id": "mclaren-artura",
+      "file": "/models/mclaren-artura.glb",
+      "bytes": 3215216,
+      "sha256": "26a2b3105635c59b7788337561540cffdfe9eda430580177b89f717d7091dc1c",
+      "license": "CC BY 4.0",
+      "creator": "Ddiaz Design"
+    },
+    {
+      "id": "bmw-m4-competition",
+      "file": "/models/bmw-m4-competition.glb",
+      "bytes": 2562388,
+      "sha256": "8d99a55dcfbf837669191fc3e54717590b9ab1f7149fa9e4fb84fdfce775a42e",
+      "license": "CC BY 4.0",
+      "creator": "RES1N"
+    },
+    {
+      "id": "bmw-m3-g80",
+      "file": "/models/bmw-m3-g80.glb",
+      "bytes": 10805012,
+      "sha256": "715c58958b2306fb10aa9d906e7e6dd465772464750eeb52a87826788f6504d3",
+      "license": "CC BY 4.0",
+      "creator": "Drifter Models"
+    }
+  ]
+}
